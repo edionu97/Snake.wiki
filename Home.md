@@ -1,4 +1,4 @@
-#The clasic snake game
+# The clasic snake game
 
 This is the sanke game,but this one is different from the original variant beacuse as time passes  the snake recive some special "gifts".
 
